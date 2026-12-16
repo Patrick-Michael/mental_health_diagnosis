@@ -54,3 +54,20 @@ Individual connections can be highlighted and explored, allowing users to inspec
 | Plugin distribution | [`manifest.json`](manifest.json) | Defines the Omarchy plugin. |
 | | [`Service.qml`](Service.qml) | Registers the application in Omacast. |
 | | [`launch.sh`](launch.sh) | Manages application startup, service execution, and shutdown. |
+
+
+## Installation
+
+The plugin requires a TryOmarchy system with Chromium installed.
+
+Run the following commands in the terminal:
+
+```bash
+git clone https://github.com/Patrick-Michael/mental_health_diagnosis.git
+cd mental_health_diagnosis
+bash install.sh
+```
+
+The installation script installs missing dependencies and registers and enables the plugin.
+
+Once installed, search for **Mental Health Diagnosis** in the application launcher. The required Ollama model (`llama3.2:3b`) is automatically downloaded if not already available.
