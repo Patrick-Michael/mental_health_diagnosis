@@ -8,4 +8,4 @@ sudo pacman -S --needed \
     uvicorn \
     ollama
 
-omarchy plugin add https://github.com/USERNAME/REPOSITORY.git --enable
+omarchy plugin add https://github.com/Patrick-Michael/mental_health_diagnosis.git --enable
