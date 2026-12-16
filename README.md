@@ -48,13 +48,13 @@ Individual connections can be highlighted and explored, allowing users to inspec
 | | [`llm_extractor.py`](llm_extractor.py) | Extracts and standardizes symptoms from freeform text using a local LLM. |
 | Knowledge and inference | [`rules.py`](rules.py) | Defines symptom groups and disorder classification criteria. |
 | | [`classifier.py`](classifier.py) | Evaluates standardized symptom input against the classification rules. |
-| System integration | [`api.py`](api.py) | Connects input processing, inference, and the frontend through FastAPI. |
+| System integration | [`api.py`](api.py) | Connects input processing, inference, and the frontend using FastAPI. |
 | Interface and visualization | [`src/index.md`](src/index.md) | Implements the input methods and interactive visualization using Observable and D3. |
 | | [`dist/`](dist/) | Contains the compiled frontend. |
 | Plugin distribution | [`manifest.json`](manifest.json) | Defines the Omarchy plugin. |
 | | [`Service.qml`](Service.qml) | Registers the application in the application launcher. |
 | | [`launch.sh`](launch.sh) | Manages application startup, service execution, and shutdown. |
-
+| | [`install.sh`](install.sh) | Installs missing dependencies and registers and enables the plugin. |
 
 ## Installation
 
