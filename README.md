@@ -52,7 +52,7 @@ Individual connections can be highlighted and explored, allowing users to inspec
 | Interface and visualization | [`src/index.md`](src/index.md) | Implements the input methods and interactive visualization using Observable and D3. |
 | | [`dist/`](dist/) | Contains the compiled frontend. |
 | Plugin distribution | [`manifest.json`](manifest.json) | Defines the Omarchy plugin. |
-| | [`Service.qml`](Service.qml) | Registers the application in Omacast. |
+| | [`Service.qml`](Service.qml) | Registers the application in the application launcher. |
 | | [`launch.sh`](launch.sh) | Manages application startup, service execution, and shutdown. |
 
 
