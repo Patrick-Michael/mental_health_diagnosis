@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "mh.diagnosis",
+  "name": "Mental Health Diagnosis",
+  "version": "1.0.0",
+  "description": "Local rule-based symptom classification demonstration.",
+  "kinds": ["service"],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
