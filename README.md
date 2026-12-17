@@ -56,6 +56,10 @@ Individual connections can be highlighted and explored, allowing users to inspec
 | | [`launch.sh`](launch.sh) | Manages application startup, service execution, and shutdown. |
 | | [`install.sh`](install.sh) | Installs missing dependencies and registers and enables the plugin. |
 
+<p align="center">
+  <img src="media/pipeline-structure.svg" alt="Functional architecture">
+</p>
+
 ## Installation
 
 The plugin requires a TryOmarchy system with Chromium installed.
