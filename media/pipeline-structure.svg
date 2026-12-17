@@ -1,0 +1,261 @@
+<svg image-rendering="auto" stroke-dashoffset="0" font-size="12px" stroke-linejoin="miter" font-style="normal" font-family="'Dialog'" stroke-width="1" font-weight="normal" stroke-dasharray="none" fill="black" stroke-opacity="1" shape-rendering="auto" stroke-miterlimit="10" stroke-linecap="square" stroke="black" text-rendering="auto" color-interpolation="auto" color-rendering="auto" fill-opacity="1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="562.5141633554083 14.83357232 399.59381898454745 675.668" style="max-height: 500px" width="399.59381898454745" height="675.668">
+  
+  <defs id="genericDefs"/>
+  <g>
+    <defs id="defs1">
+      <clipPath id="clipPath1" clipPathUnits="userSpaceOnUse">
+        <path d="M0 0 L1496 0 L1496 826 L0 826 L0 0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath2" clipPathUnits="userSpaceOnUse">
+        <path d="M30 407 L2951.875 407 L2951.875 2020.2812 L30 2020.2812 L30 407 Z"/>
+      </clipPath>
+      <clipPath id="clipPath3" clipPathUnits="userSpaceOnUse">
+        <path d="M0 0 L0 98 L220 98 L220 0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath4" clipPathUnits="userSpaceOnUse">
+        <path d="M-0 -0 L-0 98 L220 98 L220 -0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath5" clipPathUnits="userSpaceOnUse">
+        <path d="M0 -0 L0 98 L220 98 L220 -0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath6" clipPathUnits="userSpaceOnUse">
+        <path d="M-0 0 L-0 82 L220 82 L220 0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath7" clipPathUnits="userSpaceOnUse">
+        <path d="M0.0001 -0 L0.0001 82 L220 82 L220 -0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath8" clipPathUnits="userSpaceOnUse">
+        <path d="M0 -0 L0 82 L220 82 L220 -0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath9" clipPathUnits="userSpaceOnUse">
+        <path d="M0 0 L0 82 L220 82 L220 0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath10" clipPathUnits="userSpaceOnUse">
+        <path d="M0.0001 0 L0.0001 82 L220 82 L220 0 Z"/>
+      </clipPath>
+      <clipPath id="clipPath11" clipPathUnits="userSpaceOnUse">
+        <path d="M0.0001 0 L0.0001 98 L220 98 L220 0 Z"/>
+      </clipPath>
+    </defs>
+    <g stroke="white" transform="scale(0.512,0.512) translate(-30,-407)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="white">
+      <rect stroke="none" clip-path="url(#clipPath2)" y="407" height="1614" width="2922" x="30"/>
+    </g>
+    <g stroke="rgb(245,245,245)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(245,245,245)">
+      <rect stroke="none" height="521.1365" ry="4" rx="4" width="555.125" clip-path="url(#clipPath2)" y="464.8635" x="1257.9375"/>
+      <rect stroke="none" height="22.3765" width="555.125" fill="rgb(235,235,235)" clip-path="url(#clipPath2)" y="464.8635" x="1257.9375"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" stroke-linecap="butt" font-size="15px">
+      <text stroke="none" clip-path="url(#clipPath2)" y="481.9441" xml:space="preserve" x="1495.0776">Input Layer</text>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-dasharray="6,2" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="521.1365" ry="4" rx="4" width="555.125" fill="none" clip-path="url(#clipPath2)" y="464.8635" x="1257.9375"/>
+    </g>
+    <g stroke="rgb(239,213,141)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(239,213,141)">
+      <rect stroke="none" height="106" ry="4" rx="4" width="243" clip-path="url(#clipPath2)" y="504.16" x="1287.32"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="106" ry="4" rx="4" width="243" fill="none" clip-path="url(#clipPath2)" y="504.16" x="1287.32"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1298,508)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath3)" y="18" xml:space="preserve" x="64">Structured input</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath3)" y="18" xml:space="preserve" x="156"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" font-style="italic" clip-path="url(#clipPath3)" y="34" x="40">For knowledgeable users</text>
+    </g>
+    <g stroke-miterlimit="1.45" stroke="white" font-style="italic" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" fill="white" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1298,508)" stroke-linecap="butt">
+      <line y1="40" x2="214" clip-path="url(#clipPath3)" x1="214" fill="none" y2="41"/>
+      <line y1="41" x2="214" clip-path="url(#clipPath3)" x1="5" fill="none" y2="41"/>
+      <line stroke="rgb(64,64,64)" y2="40" y1="40" x2="214" x1="5" fill="none" clip-path="url(#clipPath3)"/>
+      <line stroke="rgb(64,64,64)" y2="41" y1="40" x2="5" x1="5" fill="none" clip-path="url(#clipPath3)"/>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="black" clip-path="url(#clipPath3)" y="58" x="34">Symptom selection using a </text>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="black" clip-path="url(#clipPath3)" y="74" x="32">searchable dropdown menu</text>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="black" clip-path="url(#clipPath3)" y="74" x="187"> </text>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="rgb(102,102,102)" clip-path="url(#clipPath3)" y="90" x="75">src/index.md</text>
+    </g>
+    <g stroke="rgb(239,213,141)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(239,213,141)">
+      <rect stroke="none" height="106" ry="4" rx="4" width="243" clip-path="url(#clipPath2)" y="502.24" x="1549.04"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="106" ry="4" rx="4" width="243" fill="none" clip-path="url(#clipPath2)" y="502.24" x="1549.04"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1560,506)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath4)" y="18" xml:space="preserve" x="71">Freeform text</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath4)" y="18" xml:space="preserve" x="148"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" font-style="italic" clip-path="url(#clipPath4)" y="34" x="28">For non-knowledgeable users</text>
+    </g>
+    <g stroke-miterlimit="1.45" stroke="white" font-style="italic" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" fill="white" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1560,506)" stroke-linecap="butt">
+      <line y1="40" x2="214" clip-path="url(#clipPath4)" x1="214" fill="none" y2="41"/>
+      <line y1="41" x2="214" clip-path="url(#clipPath4)" x1="5" fill="none" y2="41"/>
+      <line stroke="rgb(64,64,64)" y2="40" y1="40" x2="214" x1="5" fill="none" clip-path="url(#clipPath4)"/>
+      <line stroke="rgb(64,64,64)" y2="41" y1="40" x2="5" x1="5" fill="none" clip-path="url(#clipPath4)"/>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="black" clip-path="url(#clipPath4)" y="58" x="13">Symptom description using natural </text>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="black" clip-path="url(#clipPath4)" y="74" x="84">language</text>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="black" clip-path="url(#clipPath4)" y="74" x="136"> </text>
+      <text xml:space="preserve" stroke="none" font-style="normal" fill="rgb(102,102,102)" clip-path="url(#clipPath4)" y="90" x="75">src/index.md</text>
+    </g>
+    <g stroke="rgb(239,213,141)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(239,213,141)">
+      <rect stroke="none" height="106" ry="4" rx="4" width="243" clip-path="url(#clipPath2)" y="635.4" x="1549.76"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="106" ry="4" rx="4" width="243" fill="none" clip-path="url(#clipPath2)" y="635.4" x="1549.76"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1561,639)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath5)" y="18" xml:space="preserve" x="67">LLM extraction</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath5)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath5)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath5)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath5)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath5)" y="42" xml:space="preserve" x="20">Extraction and standardization of </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath5)" y="58" xml:space="preserve" x="32">symptoms from freeform text</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath5)" y="58" xml:space="preserve" x="188"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath5)" y="74" x="67">llm_extractor.py</text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath5)" y="74" x="152"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath5)" y="90" x="43">Ollama · Llama 3.2 (3B) </text>
+    </g>
+    <g stroke="rgb(239,213,141)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(239,213,141)">
+      <rect stroke="none" height="106" ry="4" rx="4" width="243" clip-path="url(#clipPath2)" y="865" x="1413.92"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="106" ry="4" rx="4" width="243" fill="none" clip-path="url(#clipPath2)" y="865" x="1413.92"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1425,876)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath6)" y="18" xml:space="preserve" x="41">Standardized symptoms</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath6)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath6)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath6)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath6)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath6)" y="42" xml:space="preserve" x="26">Common structured symptom </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath6)" y="58" xml:space="preserve" x="7">representation for both input methods</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath6)" y="58" xml:space="preserve" x="213"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath6)" y="74" x="94">JSON</text>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <path clip-path="url(#clipPath2)" d="M1670.8267 608.2634 L1670.9301 627.3801" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1670.9733 635.3799 L1675.9083 623.3531 L1670.9247 626.3801 L1665.9086 623.4071 Z"/>
+      <path clip-path="url(#clipPath2)" d="M1672.6067 741.387 L1673.9976 796.1095 L1534.9976 796.1095 L1534.9976 856.9899" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1534.9976 864.9899 L1539.9976 852.9899 L1534.9976 855.9899 L1529.9976 852.9899 Z"/>
+      <path clip-path="url(#clipPath2)" d="M1409.0806 610.1469 L1410 797.1095 L1410 797.1095 L1534.9976 796.1095 L1535.2086 857.0003" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1535.2363 865.0002 L1540.1947 852.983 L1535.2052 856.0003 L1530.1948 853.0176 Z"/>
+    </g>
+    <g stroke="rgb(245,245,245)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(245,245,245)">
+      <rect stroke="none" height="335.6765" ry="4" rx="4" width="711.0375" clip-path="url(#clipPath2)" y="1044.7735" x="1165.9813"/>
+      <rect stroke="none" height="22.3765" width="711.0375" fill="rgb(235,235,235)" clip-path="url(#clipPath2)" y="1044.7735" x="1165.9812"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" stroke-linecap="butt" font-size="15px">
+      <text stroke="none" clip-path="url(#clipPath2)" y="1061.8541" xml:space="preserve" x="1466.0557">Inference Layer</text>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-dasharray="6,2" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="335.6765" ry="4" rx="4" width="711.0375" fill="none" clip-path="url(#clipPath2)" y="1044.7735" x="1165.9813"/>
+    </g>
+    <g stroke="rgb(176,201,229)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(176,201,229)">
+      <rect stroke="none" height="118.1" ry="4" rx="4" width="228.55" clip-path="url(#clipPath2)" y="1153.5618" x="1595.725"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="118.1" ry="4" rx="4" width="228.55" fill="none" clip-path="url(#clipPath2)" y="1153.5618" x="1595.725"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1600,1171)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath7)" y="18" xml:space="preserve" x="62">Inference engine</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath7)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath7)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath7)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath7)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath7)" y="42" xml:space="preserve" x="6">Evaluation of standardized symptoms </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath7)" y="58" xml:space="preserve" x="36">against classification rules</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath7)" y="58" xml:space="preserve" x="183"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath7)" y="74" x="77">classifier.py</text>
+    </g>
+    <g stroke="rgb(176,201,229)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(176,201,229)">
+      <rect stroke="none" height="110.9" ry="4" rx="4" width="229.35" clip-path="url(#clipPath2)" y="1084.55" x="1235.325"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="110.9" ry="4" rx="4" width="229.35" fill="none" clip-path="url(#clipPath2)" y="1084.55" x="1235.325"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1240,1099)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath8)" y="18" xml:space="preserve" x="53">Symptom dictionary</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath8)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath8)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath8)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath8)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath8)" y="42" xml:space="preserve" x="11">Symptom terminology and linguistic </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath8)" y="58" xml:space="preserve" x="88">variants</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath8)" y="58" xml:space="preserve" x="131"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath8)" y="74" x="61">symptom_map.py</text>
+    </g>
+    <g stroke="rgb(176,201,229)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(176,201,229)">
+      <rect stroke="none" height="122.1" ry="4" rx="4" width="230.95" clip-path="url(#clipPath2)" y="1211.5618" x="1234.525"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="122.1" ry="4" rx="4" width="230.95" fill="none" clip-path="url(#clipPath2)" y="1211.5618" x="1234.525"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1240,1231)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath9)" y="18" xml:space="preserve" x="55">Classification rules</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath9)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath9)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath9)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath9)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath9)" y="42" xml:space="preserve" x="25">Symptom groups and disorder </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath9)" y="58" xml:space="preserve" x="54">classification criteria</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath9)" y="58" xml:space="preserve" x="166"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath9)" y="74" x="88">rules.py</text>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <path clip-path="url(#clipPath2)" d="M1521.5 986.0046 L1521.5 1036.7864" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1521.5 1044.7864 L1526.5 1032.7864 L1521.5 1035.7864 L1516.5 1032.7864 Z"/>
+      <path clip-path="url(#clipPath2)" d="M1464.6533 1186.251 L1530 1212.6118 L1587.6982 1212.6118" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1595.6982 1212.6118 L1583.6982 1207.6118 L1586.6982 1212.6118 L1583.6982 1217.6118 Z"/>
+      <path clip-path="url(#clipPath2)" d="M1465.4443 1234.1304 L1530 1212.6118 L1587.7349 1212.6118" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1595.7349 1212.6118 L1583.7349 1207.6118 L1586.7349 1212.6118 L1583.7349 1217.6118 Z"/>
+    </g>
+    <g stroke="rgb(245,245,245)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(245,245,245)">
+      <rect stroke="none" height="285.5765" ry="4" rx="4" width="257" clip-path="url(#clipPath2)" y="1440.0235" x="1400.1"/>
+      <rect stroke="none" height="22.3765" width="257" fill="rgb(235,235,235)" clip-path="url(#clipPath2)" y="1440.0235" x="1400.1"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" stroke-linecap="butt" font-size="15px">
+      <text stroke="none" clip-path="url(#clipPath2)" y="1457.1041" xml:space="preserve" x="1481.9301">Output Layer</text>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-dasharray="6,2" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="285.5765" ry="4" rx="4" width="257" fill="none" clip-path="url(#clipPath2)" y="1440.0235" x="1400.1"/>
+    </g>
+    <g stroke="rgb(181,214,186)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(181,214,186)">
+      <rect stroke="none" height="105.2" ry="4" rx="4" width="222.8" clip-path="url(#clipPath2)" y="1477.4" x="1418.6"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="105.2" ry="4" rx="4" width="222.8" fill="none" clip-path="url(#clipPath2)" y="1477.4" x="1418.6"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1419,1489)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath10)" y="18" xml:space="preserve" x="50">Classification results</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath10)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath10)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath10)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath10)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath10)" y="42" xml:space="preserve" x="16">Structured symptom matches and </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath10)" y="58" xml:space="preserve" x="29">disorder classification results</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath10)" y="58" xml:space="preserve" x="191"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath10)" y="74" x="94">JSON</text>
+    </g>
+    <g stroke="rgb(181,214,186)" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" fill="rgb(181,214,186)">
+      <rect stroke="none" height="105.2" ry="4" rx="4" width="222.8" clip-path="url(#clipPath2)" y="1605.4" x="1418.6"/>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <rect height="105.2" ry="4" rx="4" width="222.8" fill="none" clip-path="url(#clipPath2)" y="1605.4" x="1418.6"/>
+    </g>
+    <g stroke-miterlimit="1.45" font-weight="bold" shape-rendering="geometricPrecision" font-family="sans-serif" text-rendering="geometricPrecision" transform="matrix(0.512,0,0,0.512,-15.36,-208.384) translate(1419,1609)" stroke-linecap="butt">
+      <text stroke="none" clip-path="url(#clipPath11)" y="18" xml:space="preserve" x="43">Interactive visualization</text>
+      <line stroke="white" y2="25" y1="24" x2="214" x1="214" fill="none" clip-path="url(#clipPath11)"/>
+      <line stroke="white" y2="25" y1="25" x2="214" x1="5" fill="none" clip-path="url(#clipPath11)"/>
+      <line stroke="rgb(64,64,64)" y2="24" y1="24" x2="214" x1="5" fill="none" clip-path="url(#clipPath11)"/>
+      <line stroke="rgb(64,64,64)" y2="25" y1="24" x2="5" x1="5" fill="none" clip-path="url(#clipPath11)"/>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath11)" y="42" xml:space="preserve" x="9">Interactive representation of the data </text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath11)" y="58" xml:space="preserve" x="26">journey and classification logic</text>
+      <text stroke="none" font-weight="normal" clip-path="url(#clipPath11)" y="58" xml:space="preserve" x="194"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath11)" y="74" x="75">src/index.md</text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath11)" y="74" x="145"> </text>
+      <text xml:space="preserve" font-weight="normal" stroke="none" fill="rgb(102,102,102)" clip-path="url(#clipPath11)" y="90" x="57">Observable · D3.js </text>
+    </g>
+    <g stroke-linecap="butt" transform="matrix(0.512,0,0,0.512,-15.36,-208.384)" shape-rendering="geometricPrecision" stroke-miterlimit="1.45" text-rendering="geometricPrecision">
+      <path clip-path="url(#clipPath2)" d="M1528.6 1380.454 L1528.6 1432.0104" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1528.6 1440.0104 L1533.6 1428.0104 L1528.6 1431.0104 L1523.6 1428.0104 Z"/>
+      <path clip-path="url(#clipPath2)" d="M1530 1582.6229 L1530 1597.3729" fill="none"/>
+      <path stroke="none" clip-path="url(#clipPath2)" d="M1530 1605.3729 L1535 1593.3729 L1530 1596.3729 L1525 1593.3729 Z"/>
+    </g>
+  </g>
+</svg>
